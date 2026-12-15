@@ -29,3 +29,5 @@
 ## Contact / Contatto
 
 [dddigital.net](https://dddigital.net) - info@dddigital.net
+
+<p align="center"><a href="https://ko-fi.com/dddigitalnet"><img alt="Support on Ko-fi / Sostienici su Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20%2F%20Sostienici-FF5E5B?logo=ko-fi&logoColor=white"></a></p>
