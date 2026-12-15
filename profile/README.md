@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-profilo-1280x320-scuro.png">
-    <img alt="DDDIGITAL - One vision. Every screen." src="banner-profilo-1280x320-chiaro.png" width="100%">
-  </picture>
+  <img alt="DDDIGITAL - One vision. Every screen." src="banner-profilo-1280x320-scuro.png" width="100%">
 </p>
 
 ## About / Chi siamo
