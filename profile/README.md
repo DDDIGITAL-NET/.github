@@ -1,19 +1,19 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-profilo-1280x320-scuro.png">
-    <img alt="DDDIGITAL - Open source for Ubuntu" src="banner-profilo-1280x320-chiaro.png" width="100%">
+    <img alt="DDDIGITAL - Wise by Design." src="banner-profilo-1280x320-chiaro.png" width="100%">
   </picture>
 </p>
 
 ## About / Chi siamo
 
-**EN** - DDDIGITAL is a small studio making open source apps for Ubuntu. Code is free (GPL-3), graphics are CC BY-SA 4.0.
+**EN** - DDDIGITAL is a software development agency. We build web and software for our clients, and we publish some of our work as open source. Our open source code is free (GPL-3), graphics are CC BY-SA 4.0.
 
-**IT** - DDDIGITAL è un piccolo studio che realizza app open source per Ubuntu. Il codice è libero (GPL-3), la grafica è CC BY-SA 4.0.
+**IT** - DDDIGITAL è un'agenzia di sviluppo software. Realizziamo siti e software per i nostri clienti e pubblichiamo parte del nostro lavoro come open source. Il nostro codice open source è libero (GPL-3), la grafica è CC BY-SA 4.0.
 
-## Products / Prodotti
+## Open source projects / Progetti open source
 
-| Product / Prodotto | EN | IT | Repo |
+| Project / Progetto | EN | IT | Repo |
 |---|---|---|---|
 | **UbuSuite** | The first open source app for Ubuntu (GPL-3). | La prima app open source per Ubuntu (GPL-3). | [DDDIGITAL-NET/UbuSuite](https://github.com/DDDIGITAL-NET/UbuSuite) |
 | **FFold** | Folder icons for Ubuntu. | Icone delle cartelle per Ubuntu. | [DDDIGITAL-NET/FFold](https://github.com/DDDIGITAL-NET/FFold) |
