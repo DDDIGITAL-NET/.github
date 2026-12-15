@@ -15,8 +15,8 @@
 
 | Product / Prodotto | EN | IT | Repo |
 |---|---|---|---|
-| **UbuSuite** | The first open source app for Ubuntu (GPL-3). | La prima app open source per Ubuntu (GPL-3). | [dddigital-net/ubusuite](https://github.com/dddigital-net/ubusuite) |
-| **FFold** | Folder icons for Ubuntu. | Icone delle cartelle per Ubuntu. | [dddigital-net/ffold](https://github.com/dddigital-net/ffold) |
+| **UbuSuite** | The first open source app for Ubuntu (GPL-3). | La prima app open source per Ubuntu (GPL-3). | [DDDIGITAL-NET/UbuSuite](https://github.com/DDDIGITAL-NET/UbuSuite) |
+| **FFold** | Folder icons for Ubuntu. | Icone delle cartelle per Ubuntu. | [DDDIGITAL-NET/FFold](https://github.com/DDDIGITAL-NET/FFold) |
 
 ## Contributing / Contribuire
 
