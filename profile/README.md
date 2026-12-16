@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="DDDIGITAL - One vision. Every screen." src="banner-profilo-1280x320-scuro.png" width="100%">
+  <img alt="DDDIGITAL - One vision. Every screen." src="https://raw.githubusercontent.com/DDDIGITAL-NET/.github/main/profile/banner-profilo-1280x320-scuro.png" width="100%">
 </p>
 
 ## About / Chi siamo
